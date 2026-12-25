@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "andreoficial-brasil",
+    "name": "TV Brasil",
+    "genres": [
+      "Variedades",
+      "Públicos"
+    ],
+    "website": "https://tvbrasil.ebc.com.br/webtv",
+    "description": "Transmissão web oficial da TV Brasil / EBC. A emissora pode interromper programas sem direitos para exibição na internet.",
+    "type": "tv",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "andreoficial-brasil"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "andreoficial-minas",
+    "name": "Rede Minas",
+    "genres": [
+      "Cultura",
+      "Públicos"
+    ],
+    "website": "https://redeminas.tv/aovivo/",
+    "description": "Fonte: player oficial EMCPlay / ZoePlay incorporado pelo site da Rede Minas.",
+    "type": "tv",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "andreoficial-minas"
+    }
+  }
+}

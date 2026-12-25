@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "andreoficial-cultura",
+    "name": "TV Cultura",
+    "genres": [
+      "Cultura",
+      "Públicos"
+    ],
+    "website": "https://cultura.uol.com.br/aovivo/",
+    "description": "Fonte: player oficial da TV Cultura / Fundação Padre Anchieta.",
+    "type": "tv",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "andreoficial-cultura"
+    }
+  }
+}
