@@ -1,0 +1,29 @@
+{
+  "id": "local.andre.canaisoficiais",
+  "version": "0.1.1",
+  "name": "Canais oficiais · André",
+  "description": "Fontes dos players oficiais da TV Câmara, TV Brasil, TV Cultura e Rede Minas. Reprodução direta da emissora; sem retransmissão pelo addon.",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "tv"
+  ],
+  "idPrefixes": [
+    "andreoficial-"
+  ],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "oficiais",
+      "name": "Canais oficiais"
+    }
+  ],
+  "behaviorHints": {
+    "adult": false,
+    "p2p": false,
+    "configurable": false
+  }
+}
