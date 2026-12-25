@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "Fonte oficial",
+      "title": "TV Brasil · Ao vivo",
+      "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}
