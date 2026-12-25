@@ -1,0 +1,68 @@
+{
+  "metas": [
+    {
+      "id": "andreoficial-camara",
+      "type": "tv",
+      "name": "TV Câmara",
+      "genres": [
+        "Notícias",
+        "Públicos"
+      ],
+      "website": "https://www.camara.leg.br/tv/aovivo/",
+      "description": "Transmissão oficial da TV Câmara. Fonte: Câmara dos Deputados.",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "andreoficial-camara"
+      }
+    },
+    {
+      "id": "andreoficial-brasil",
+      "type": "tv",
+      "name": "TV Brasil",
+      "genres": [
+        "Variedades",
+        "Públicos"
+      ],
+      "website": "https://tvbrasil.ebc.com.br/webtv",
+      "description": "Transmissão web oficial da TV Brasil / EBC. A programação depende dos direitos para internet.",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "andreoficial-brasil"
+      }
+    },
+    {
+      "id": "andreoficial-cultura",
+      "type": "tv",
+      "name": "TV Cultura",
+      "genres": [
+        "Cultura",
+        "Públicos"
+      ],
+      "website": "https://cultura.uol.com.br/aovivo/",
+      "description": "Fonte: player oficial da TV Cultura / Fundação Padre Anchieta.",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "andreoficial-cultura"
+      }
+    },
+    {
+      "id": "andreoficial-minas",
+      "type": "tv",
+      "name": "Rede Minas",
+      "genres": [
+        "Cultura",
+        "Públicos"
+      ],
+      "website": "https://redeminas.tv/aovivo/",
+      "description": "Fonte: player oficial EMCPlay / ZoePlay incorporado pelo site da Rede Minas.",
+      "posterShape": "landscape",
+      "behaviorHints": {
+        "isLive": true,
+        "defaultVideoId": "andreoficial-minas"
+      }
+    }
+  ]
+}
