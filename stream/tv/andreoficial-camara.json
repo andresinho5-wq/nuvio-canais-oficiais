@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "Fonte oficial",
+      "title": "TV Câmara · Ao vivo",
+      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    }
+  ]
+}
