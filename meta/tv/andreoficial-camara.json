@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "andreoficial-camara",
+    "type": "tv",
+    "name": "TV Câmara",
+    "genres": [
+      "Notícias",
+      "Públicos"
+    ],
+    "website": "https://www.camara.leg.br/tv/aovivo/",
+    "description": "Transmissão oficial da TV Câmara. Fonte: Câmara dos Deputados.",
+    "posterShape": "landscape",
+    "behaviorHints": {
+      "isLive": true,
+      "defaultVideoId": "andreoficial-camara"
+    }
+  }
+}
